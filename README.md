@@ -28,25 +28,25 @@ I worked four jobs while pursuing my degree. Here’s what I’ve been working t
 
 I deployed a file-sharing service using Apache, PHP, and MariaDB on a Rocky Linux VM. I configured the application’s permissions and verified that I could sign in from a separate Windows machine. [View the Nextcloud project](https://github.com/AyeZWalk/NextCloud-On-Rocky-Linux)
 
+### Network Traffic Analysis
+
+I summarized two coursework captures with verified protocol counts and documented how I would narrow a network investigation. [View the packet analysis](https://github.com/AyeZWalk/network-traffic-analysis)
+
 ### Vulnerability Assessment and Firewall Lab
 
 I configured an OPNsense firewall and ran two Nessus scans against the same Windows VM. The unauthenticated scan reported **30 findings**, and the authenticated scan reported **50**. I compared what the scanner could see with each level of access and documented how I’d prioritize and verify fixes. [View the firewall lab](https://github.com/AyeZWalk/vulnerability-assessment-lab)
-
-### SnowBe Security Governance Case Study
-
-I presented my team’s security maturity assessment for a fictional retailer and explained how threat modeling informed our policy recommendations. [View the SnowBe case study](https://github.com/AyeZWalk/snowbe-security-governance)
-
-### Web Application Incident Review
-
-I turned a fictional web security incident into a response plan covering containment, scope, and verification of access controls. [View the incident case study](https://github.com/AyeZWalk/fictional-web-incident-review)
 
 ### Azure Blob Storage Security Design
 
 I proposed a storage security design using private networking, scoped access, monitoring, and a recovery validation plan. [View the Azure design](https://github.com/AyeZWalk/azure-storage-security-design)
 
-### Network Traffic Analysis
+### Web Application Incident Review
 
-I summarized two coursework captures with verified protocol counts and documented how I would narrow a network investigation. [View the packet analysis](https://github.com/AyeZWalk/network-traffic-analysis)
+I turned a fictional web security incident into a response plan covering containment, scope, and verification of access controls. [View the incident case study](https://github.com/AyeZWalk/fictional-web-incident-review)
+
+### SnowBe Security Governance Case Study
+
+I presented my team’s security maturity assessment for a fictional retailer and explained how threat modeling informed our policy recommendations. [View the SnowBe case study](https://github.com/AyeZWalk/snowbe-security-governance)
 
 ### AI-Assisted Triage in Network Security
 
