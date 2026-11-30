@@ -40,6 +40,10 @@ I configured an OPNsense firewall and ran two Nessus scans against the same Wind
 
 I proposed a storage security design using private networking, scoped access, monitoring, and a recovery validation plan. [View the Azure design](https://github.com/AyeZWalk/azure-storage-security-design)
 
+### AWS IAM and MFA Lab
+
+I documented MFA enrollment, user provisioning, and region-access settings in an AWS lab. I also outlined how I’d verify sign-in and permission behavior with a test identity. [View the AWS IAM lab](https://github.com/AyeZWalk/iam-mfa-access-review)
+
 ### Web Application Incident Review
 
 I turned a fictional web security incident into a response plan covering containment, scope, and verification of access controls. [View the incident case study](https://github.com/AyeZWalk/fictional-web-incident-review)
