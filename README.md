@@ -28,6 +28,10 @@ I worked four jobs while pursuing my degree. Here’s what I’ve been working t
 
 I deployed a file-sharing service using Apache, PHP, and MariaDB on a Rocky Linux VM. I configured the application’s permissions and verified that I could sign in from a separate Windows machine. [View the Nextcloud project](https://github.com/AyeZWalk/NextCloud-On-Rocky-Linux)
 
+### Windows Server 2019 NLB and IIS
+
+I configured a two-node Windows Server cluster for an IIS lab, joined the second server to the domain, and verified both hosts reached **Converged** in Network Load Balancing Manager. [View the Windows Server lab](https://github.com/AyeZWalk/windows-server-nlb-iis)
+
 ### Network Traffic Analysis
 
 I summarized two coursework captures with verified protocol counts and documented how I would narrow a network investigation. [View the packet analysis](https://github.com/AyeZWalk/network-traffic-analysis)
